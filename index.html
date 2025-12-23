@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>بيت السلامة</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Tahoma, Arial;
+    background:#faf7f2;
+}
+
+.main{
+    padding:40px;
+    text-align:center;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#fff;
+    width:260px;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    border-top:5px solid #b30000;
+}
+
+.card h3{
+    color:#006400;
+}
+
+.card p{
+    color:#444;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<div id="header"></div>
+
+<!-- Content -->
+<div class="main">
+    <h1>مرحباً بكم في بيت السلامة</h1>
+    <p>نوفر أفضل معدات الأمن والسلامة والوقاية الشخصية ومكافحة الحريق</p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>معدات الوقاية</h3>
+            <p>خوذ – نظارات – قفازات – أحذية سلامة</p>
+        </div>
+
+        <div class="card">
+            <h3>معدات الحريق</h3>
+            <p>طفايات – خراطيم – أنظمة إنذار</p>
+        </div>
+
+        <div class="card">
+            <h3>معدات الأمن</h3>
+            <p>لافتات تحذيرية – ستر عاكسة</p>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<div id="footer"></div>
+
+<script>
+fetch("header.html")
+.then(res => res.text())
+.then(data => document.getElementById("header").innerHTML = data);
+
+fetch("footer.html")
+.then(res => res.text())
+.then(data => document.getElementById("footer").innerHTML = data);
+</script>
+
+</body>
+</html>
